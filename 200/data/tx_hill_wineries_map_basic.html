@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5aeb351c19e5c80c5ecb17b8af5d7b46 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; top: 10px; left: 50%; transform: translateX(-50%);
+     z-index: 1000; background-color: white; padding: 10px 20px;
+     border: 2px solid #BF5700; border-radius: 8px; font-family: Georgia, serif;
+     font-size: 16px; font-weight: bold; color: #BF5700;
+     box-shadow: 2px 2px 6px rgba(0,0,0,0.3);">
+    🍷 Texas Hill Country Wineries
+</div>
+    
+            <div class="folium-map" id="map_5aeb351c19e5c80c5ecb17b8af5d7b46" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5aeb351c19e5c80c5ecb17b8af5d7b46 = L.map(
+                "map_5aeb351c19e5c80c5ecb17b8af5d7b46",
+                {
+                    center: [30.246946060606057, -98.57117413636364],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_60b188e495249417b6eddeb33d1e7c09 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_60b188e495249417b6eddeb33d1e7c09.addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+            var circle_marker_8c79a94f22c3f1cab36b401032ab50f1 = L.circleMarker(
+                [30.259521, -98.485499],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_b8438133483093da04f0fb429ed6ebaf = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_963cf0e559a38c1a4827a2e95852da18 = $(`<div id="html_963cf0e559a38c1a4827a2e95852da18" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             12 FIRES Winery & Vineyard         </h4>         <b>📍 12 Twelve Fires Rd, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: By Appointment Fri-Sun, 12-6pm<br>         <br><span style='font-size: 12px;'>Step into the enchanting world of 12 FIRES Tasting Room, your gateway to the soul of Texas wine country. No need for reservations if you’re a group under 12 – simply stroll in and immerse yourself in our state-of-the-art tasting room, set amidst the ...</span>         <br><a href='https://12fires.com' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_b8438133483093da04f0fb429ed6ebaf.setContent(html_963cf0e559a38c1a4827a2e95852da18);
+            
+        
+
+        circle_marker_8c79a94f22c3f1cab36b401032ab50f1.bindPopup(popup_b8438133483093da04f0fb429ed6ebaf)
+        ;
+
+        
+    
+    
+            circle_marker_8c79a94f22c3f1cab36b401032ab50f1.bindTooltip(
+                `<div>
+                     🍷 12 FIRES Winery & Vineyard — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1ea555bf6a1d4d55c63ff36e70115763 = L.circleMarker(
+                [30.249248, -98.603714],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_4a0a7f26e0f42fd14b5c311a78283ae5 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_f2861f8250c0831fe372686184935cc5 = $(`<div id="html_f2861f8250c0831fe372686184935cc5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Ab Astris Winery         </h4>         <b>📍 320 Klein Rd, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Mon 12-5, Sat 12-6<br>         <br><span style='font-size: 12px;'>We are a family-owned, boutique winery dedicated to producing handcrafted vintages in the heart of the Texas Hill Country. Located next to the LBJ National Park, come enjoy a glass of 100% Texas wine under our oak grove while looking onto our twelve ...</span>         <br><a href='http://abastriswinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_4a0a7f26e0f42fd14b5c311a78283ae5.setContent(html_f2861f8250c0831fe372686184935cc5);
+            
+        
+
+        circle_marker_1ea555bf6a1d4d55c63ff36e70115763.bindPopup(popup_4a0a7f26e0f42fd14b5c311a78283ae5)
+        ;
+
+        
+    
+    
+            circle_marker_1ea555bf6a1d4d55c63ff36e70115763.bindTooltip(
+                `<div>
+                     🍷 Ab Astris Winery — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_61d92ce5429ec0c3b090e5490034d2c9 = L.circleMarker(
+                [29.373187, -98.521757],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_b5c052c7345ce128d2010dbcca91cdb6 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_88c21393708395b96f7a32f592036ed1 = $(`<div id="html_88c21393708395b96f7a32f592036ed1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Adega Vinho Winery         </h4>         <b>📍 1000 RM 1623, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 12:30-6, Fri-Sat 11-6, Sun 12-6<br>         <br><span style='font-size: 12px;'>Adega Vinho is a family-owned winery in Stonewall, TX. Rooted in thoughtful farming practices and traditional winemaking, the Bilger Family produces 100% Texas wine with a tip of their hat to the Portuguese style of wines. Visitors can enjoy tastings...</span>         <br><a href='https://adegavinho.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_b5c052c7345ce128d2010dbcca91cdb6.setContent(html_88c21393708395b96f7a32f592036ed1);
+            
+        
+
+        circle_marker_61d92ce5429ec0c3b090e5490034d2c9.bindPopup(popup_b5c052c7345ce128d2010dbcca91cdb6)
+        ;
+
+        
+    
+    
+            circle_marker_61d92ce5429ec0c3b090e5490034d2c9.bindTooltip(
+                `<div>
+                     🍷 Adega Vinho Winery — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7cb3d85e99aadb465eb70eb06ec56570 = L.circleMarker(
+                [30.226876, -98.709857],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_927a0bf25abf70803b4695b9f2b2487c = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_a4af3764b47235a0e02f9d719e3e83f4 = $(`<div id="html_a4af3764b47235a0e02f9d719e3e83f4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Airis'Ele Vineyards         </h4>         <b>📍 11290 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Th 10-5, Fri-Sat 10-6, Sun 11-6<br>         <br><span style='font-size: 12px;'>Pronounced (Air-is-L) No gimmicks just great wine. The beautiful tasting room allows for various picturesque panoramic views of the grove overlooking century old oak trees all while enjoying an intimate seated tasting experience. Wine and picnic item...</span>         <br><a href='https://www.airiselevineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_927a0bf25abf70803b4695b9f2b2487c.setContent(html_a4af3764b47235a0e02f9d719e3e83f4);
+            
+        
+
+        circle_marker_7cb3d85e99aadb465eb70eb06ec56570.bindPopup(popup_927a0bf25abf70803b4695b9f2b2487c)
+        ;
+
+        
+    
+    
+            circle_marker_7cb3d85e99aadb465eb70eb06ec56570.bindTooltip(
+                `<div>
+                     🍷 Airis'Ele Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_04691d575c3e6c3354c19db9df88ca56 = L.circleMarker(
+                [30.231663, -98.82394],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_29809c26aba6d7759771653bc46a2c83 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_460f53c5dffb499534701aa14cf2d478 = $(`<div id="html_460f53c5dffb499534701aa14cf2d478" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Arch Ray Winery         </h4>         <b>📍 4160 US 290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 11am-8pm, Fri-Sat 11am-9pm, Sun 11am-5pm<br>         <br><span style='font-size: 12px;'>Experience fine wine, dining and top-notch hospitality at one of Fredericksburg’s newest destination spots, Arch Ray Winery. Located on HWY 290, the beautiful Arch Ray estate offers a peaceful setting to kick back and stay awhile. Enjoy wine, beer an...</span>         <br><a href='http://www.archrayresort.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_29809c26aba6d7759771653bc46a2c83.setContent(html_460f53c5dffb499534701aa14cf2d478);
+            
+        
+
+        circle_marker_04691d575c3e6c3354c19db9df88ca56.bindPopup(popup_29809c26aba6d7759771653bc46a2c83)
+        ;
+
+        
+    
+    
+            circle_marker_04691d575c3e6c3354c19db9df88ca56.bindTooltip(
+                `<div>
+                     🍷 Arch Ray Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_62aa9b7e5150bce2332e05d026f83fa1 = L.circleMarker(
+                [30.204295, -98.710037],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_7e147dfa20e5edf4cd3d4d309ccbc755 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_eb37ccffb27f5acf48927f3d4cc7ff66 = $(`<div id="html_eb37ccffb27f5acf48927f3d4cc7ff66" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Becker Vineyards         </h4>         <b>📍 464 Becker Farms Rd, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 10-5, Fri & Sat 10-6, Sun 11-6<br>         <br><span style='font-size: 12px;'>Featured in Wine Spectator, Food & Wine, Bon Appetit, and served at The White House, our hand crafted, award-wining Bordeaux, Burgundian, and Rhone styled wines are enjoyed with fine cuisine or casual fare. Wine Club, Library Tastings, “Chef’s Table”...</span>         <br><a href='http://beckervineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_7e147dfa20e5edf4cd3d4d309ccbc755.setContent(html_eb37ccffb27f5acf48927f3d4cc7ff66);
+            
+        
+
+        circle_marker_62aa9b7e5150bce2332e05d026f83fa1.bindPopup(popup_7e147dfa20e5edf4cd3d4d309ccbc755)
+        ;
+
+        
+    
+    
+            circle_marker_62aa9b7e5150bce2332e05d026f83fa1.bindTooltip(
+                `<div>
+                     🍷 Becker Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_00bae315defe66e70257cff77417ae05 = L.circleMarker(
+                [30.239191, -98.127337],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_438b36871a3665f5328e65f982c29430 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_03898f3afc78e3c897426e6aa8210b7a = $(`<div id="html_03898f3afc78e3c897426e6aa8210b7a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Bell Springs Winery         </h4>         <b>📍 3700 Bell Springs Rd, Dripping Springs, Texas 78620</b><br>         <b>⏰ Hours:</b> HOURS: See website for current hours<br>         <br><span style='font-size: 12px;'>Bell Springs Winery & Brewery, in the beautiful hills of Dripping Springs, is the perfect place to relax and lounge on the patio under our majestic oaks, where the country breeze will remind you that you’re far from the daily grind. Live music and go...</span>         <br><a href='https://www.bellspringswinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_438b36871a3665f5328e65f982c29430.setContent(html_03898f3afc78e3c897426e6aa8210b7a);
+            
+        
+
+        circle_marker_00bae315defe66e70257cff77417ae05.bindPopup(popup_438b36871a3665f5328e65f982c29430)
+        ;
+
+        
+    
+    
+            circle_marker_00bae315defe66e70257cff77417ae05.bindTooltip(
+                `<div>
+                     🍷 Bell Springs Winery — Dripping Springs
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f7a7c4469d5ee0c819b83a639e4c3974 = L.circleMarker(
+                [29.92752, -98.93196],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_127f296d078c248ee2e89106f87dbf2d = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_f5a78b765e217f7475beb4ccef17ba2c = $(`<div id="html_f5a78b765e217f7475beb4ccef17ba2c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Bending Branch Winery         </h4>         <b>📍 142 Lindner Branch Rd, Comfort, Texas 78013</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Mon 12-6<br>         <br><span style='font-size: 12px;'>Visit the Tannat House of Texas Thursday through Monday. Bending Branch is known for its big wines – from the high acidity in Picpoul Blanc to the bold tannins in Tannat and Sagrantino. Bending Branch 1840 and ChickenDuck bourbons are also available ...</span>         <br><a href='http://bendingbranchwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_127f296d078c248ee2e89106f87dbf2d.setContent(html_f5a78b765e217f7475beb4ccef17ba2c);
+            
+        
+
+        circle_marker_f7a7c4469d5ee0c819b83a639e4c3974.bindPopup(popup_127f296d078c248ee2e89106f87dbf2d)
+        ;
+
+        
+    
+    
+            circle_marker_f7a7c4469d5ee0c819b83a639e4c3974.bindTooltip(
+                `<div>
+                     🍷 Bending Branch Winery — Comfort
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a8cecde84468b13e6775dbb318cd4964 = L.circleMarker(
+                [30.238668, -98.584709],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_bb33f65a6a30756ba35e29d5d6e9e622 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0122b76124ec8d2c1a199372b2e97b99 = $(`<div id="html_0122b76124ec8d2c1a199372b2e97b99" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Bingham Family Vineyards         </h4>         <b>📍 11157 US-290, Hye, Texas 78635</b><br>         <b>⏰ Hours:</b> Thursday-Monday 12pm-6pm<br>         <br><span style='font-size: 12px;'>Explore one of the largest selections of 100% Texas grown estate wines across Texas at our Hye, Roanoke, Grapevine, or Meadow locations. At Hye, Texas we have our Hill Country vineyard view, picnic area, and light food items to enjoy with our quality...</span>         <br><a href='https://binghamfamilyvineyards.com/visit-us-Hye/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_bb33f65a6a30756ba35e29d5d6e9e622.setContent(html_0122b76124ec8d2c1a199372b2e97b99);
+            
+        
+
+        circle_marker_a8cecde84468b13e6775dbb318cd4964.bindPopup(popup_bb33f65a6a30756ba35e29d5d6e9e622)
+        ;
+
+        
+    
+    
+            circle_marker_a8cecde84468b13e6775dbb318cd4964.bindTooltip(
+                `<div>
+                     🍷 Bingham Family Vineyards — Hye
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_2ffb556edbd3deb32fa12a040a13fb34 = L.circleMarker(
+                [30.247955, -98.541395],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_de31d081ae0ef802a618bd76a3daedfd = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0348bdf3e89772b5e52c2ceb47f4e8fd = $(`<div id="html_0348bdf3e89772b5e52c2ceb47f4e8fd" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Blue Lotus Winery         </h4>         <b>📍 8500 Hwy 290, Hye, Texas 78635</b><br>         <b>⏰ Hours:</b> HOURS: Wed-Sun 11-6<br>         <br><span style='font-size: 12px;'>Enjoy our award-winning wines and meads from our wine barrel shaped tasting room with distant views of the Texas countryside. Our wines and meads are 100% Texan. You can enjoy our carefully crafted wines and meads in either our Hye or Seguin tasting ...</span>         <br><a href='http://www.bluelotuswinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_de31d081ae0ef802a618bd76a3daedfd.setContent(html_0348bdf3e89772b5e52c2ceb47f4e8fd);
+            
+        
+
+        circle_marker_2ffb556edbd3deb32fa12a040a13fb34.bindPopup(popup_de31d081ae0ef802a618bd76a3daedfd)
+        ;
+
+        
+    
+    
+            circle_marker_2ffb556edbd3deb32fa12a040a13fb34.bindTooltip(
+                `<div>
+                     🍷 Blue Lotus Winery — Hye
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_439a5868270b04dc85f3e9e03d8fc83e = L.circleMarker(
+                [30.26102, -98.47901],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_adb51a46d9072ef18c699387ec5b4088 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_9feebbf5c88570f02d87c0b317178bd3 = $(`<div id="html_9feebbf5c88570f02d87c0b317178bd3" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Carter Creek Winery         </h4>         <b>📍 4064 US-290, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Open Daily, see website for hours<br>         <br><span style='font-size: 12px;'>Visit the tasting room at Carter Creek Winery and delight in some of the Hill Country’s finest Texas wines. Winemaker Jon McPherson was raised in the Texas viticulture, as his father was Dr. Clinton “Doc” McPherson, a pioneer of the modern Texas wine...</span>         <br><a href='https://www.cartercreek.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_adb51a46d9072ef18c699387ec5b4088.setContent(html_9feebbf5c88570f02d87c0b317178bd3);
+            
+        
+
+        circle_marker_439a5868270b04dc85f3e9e03d8fc83e.bindPopup(popup_adb51a46d9072ef18c699387ec5b4088)
+        ;
+
+        
+    
+    
+            circle_marker_439a5868270b04dc85f3e9e03d8fc83e.bindTooltip(
+                `<div>
+                     🍷 Carter Creek Winery — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d5ab0ec6f91c5a1dfb93b61934bb535e = L.circleMarker(
+                [30.10544, -98.08693],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_89dc8de24a37057d3e84bc4415eccd13 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0b86976b3d9977bde51bc4a3a38a0015 = $(`<div id="html_0b86976b3d9977bde51bc4a3a38a0015" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Driftwood Estate Winery         </h4>         <b>📍 4001 Elder Hill Rd, Driftwood, Texas 78619</b><br>         <b>⏰ Hours:</b> HOURS: See website for hours<br>         <br><span style='font-size: 12px;'>Awarded “Top Texas Wine” for our Longhorn Red. Featured in Wine Spectator’s 10 Best Wine Travel Destinations, our small boutique winery is only 25 minutes from Austin. 6 miles S of Hwy 290 on RR 12 between Dripping Springs and Wimberley. Award winnin...</span>         <br><a href='https://www.driftwoodwine.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_89dc8de24a37057d3e84bc4415eccd13.setContent(html_0b86976b3d9977bde51bc4a3a38a0015);
+            
+        
+
+        circle_marker_d5ab0ec6f91c5a1dfb93b61934bb535e.bindPopup(popup_89dc8de24a37057d3e84bc4415eccd13)
+        ;
+
+        
+    
+    
+            circle_marker_d5ab0ec6f91c5a1dfb93b61934bb535e.bindTooltip(
+                `<div>
+                     🍷 Driftwood Estate Winery — Driftwood
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1fff1aa0f3672956e102809058c04798 = L.circleMarker(
+                [29.77058, -98.27408],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_2cb325fff8a02ef15ddf1e35e927af2a = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_b85d5f9215f7b523572bd0bdb7aa7a68 = $(`<div id="html_b85d5f9215f7b523572bd0bdb7aa7a68" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Dry Comal Creek Vineyards         </h4>         <b>📍 1741 Herbelin Rd, New Braunfels, Texas 78132</b><br>         <b>⏰ Hours:</b> HOURS: See website for hours<br>         <br><span style='font-size: 12px;'>Located just outside of New Braunfels and Gruene on Highway 46, the closest vineyard to San Antonio on the Hill Country Wine Trail. Join us for fun and relaxation including our amazing 100% Texas wines. Reservations for our tastings are highly encour...</span>         <br><a href='https://drycomalcreekvineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_2cb325fff8a02ef15ddf1e35e927af2a.setContent(html_b85d5f9215f7b523572bd0bdb7aa7a68);
+            
+        
+
+        circle_marker_1fff1aa0f3672956e102809058c04798.bindPopup(popup_2cb325fff8a02ef15ddf1e35e927af2a)
+        ;
+
+        
+    
+    
+            circle_marker_1fff1aa0f3672956e102809058c04798.bindTooltip(
+                `<div>
+                     🍷 Dry Comal Creek Vineyards — New Braunfels
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b176e82a9daf7bc8829d57f5e720a40c = L.circleMarker(
+                [30.101908, -98.012479],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_f769935fd527e3adc4178d9bdebc61e1 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_ec0108e904f3658d784a16073315dcf4 = $(`<div id="html_ec0108e904f3658d784a16073315dcf4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Duchman Family Winery         </h4>         <b>📍 13308 Ranch to Market Rd 150, Driftwood, Texas 78619</b><br>         <b>⏰ Hours:</b> HOURS: Mon 12-6, Tue-Thur 12-7, Fri-Sat 12-8, Sun 12-7<br>         <br><span style='font-size: 12px;'>100% Texas Grapes. 100% Texas Wines. That is the philosophy behind Duchman Family Winery. We work with the top growers in the state, select the varietals best suited for Texas, and adhere to exacting standards in the winery in order to produce world ...</span>         <br><a href='http://duchmanwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_f769935fd527e3adc4178d9bdebc61e1.setContent(html_ec0108e904f3658d784a16073315dcf4);
+            
+        
+
+        circle_marker_b176e82a9daf7bc8829d57f5e720a40c.bindPopup(popup_f769935fd527e3adc4178d9bdebc61e1)
+        ;
+
+        
+    
+    
+            circle_marker_b176e82a9daf7bc8829d57f5e720a40c.bindTooltip(
+                `<div>
+                     🍷 Duchman Family Winery — Driftwood
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a9ff31442ac2e85403eb87facfaf78a6 = L.circleMarker(
+                [30.304968, -98.569204],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_e8a2428919e81e83abd0deaceefececa = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_039b9f049cc99982089cb22a118ab8d0 = $(`<div id="html_039b9f049cc99982089cb22a118ab8d0" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Elisa Christopher Wines         </h4>         <b>📍 1851 RR 2721, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Sat 11-4:30, Sun 12:30-4<br>         <br><span style='font-size: 12px;'>Elisa Christopher Wines’ mission is to produce premier Texas wines that establishes a national destination for wine connoisseurs. Our facilities will raise the bar in the State of Texas for experience, elegance, and sustainable practices. Our core va...</span>         <br><a href='https://www.elisachristopherwines.com' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_e8a2428919e81e83abd0deaceefececa.setContent(html_039b9f049cc99982089cb22a118ab8d0);
+            
+        
+
+        circle_marker_a9ff31442ac2e85403eb87facfaf78a6.bindPopup(popup_e8a2428919e81e83abd0deaceefececa)
+        ;
+
+        
+    
+    
+            circle_marker_a9ff31442ac2e85403eb87facfaf78a6.bindTooltip(
+                `<div>
+                     🍷 Elisa Christopher Wines — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_46b4ecf8eedc4971e67ba644b9e2fe2c = L.circleMarker(
+                [30.129866, -98.012287],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_e584f6c8bd2efaa782be4e01312a37ff = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_c5e3949501e9130b2bf3c25ecb403652 = $(`<div id="html_c5e3949501e9130b2bf3c25ecb403652" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Fall Creek Vineyards Driftwood         </h4>         <b>📍 18059A FM 1826, Driftwood, Texas 78619</b><br>         <b>⏰ Hours:</b> HOURS: Fri 11-7pm, Sat 11-7pm, Sun 12-6pm<br>         <br><span style='font-size: 12px;'>Fall Creek Vineyards, awarded “TOP TEXAS WINERY ” and named “Top 101 Wineries in US”, crafts 100% Terroir-driven Texas wines. Savor our locally grown, internationally known wines, enjoy the beauty of our two wineries, welcoming hospitality of our kno...</span>         <br><a href='http://www.fcv.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_e584f6c8bd2efaa782be4e01312a37ff.setContent(html_c5e3949501e9130b2bf3c25ecb403652);
+            
+        
+
+        circle_marker_46b4ecf8eedc4971e67ba644b9e2fe2c.bindPopup(popup_e584f6c8bd2efaa782be4e01312a37ff)
+        ;
+
+        
+    
+    
+            circle_marker_46b4ecf8eedc4971e67ba644b9e2fe2c.bindTooltip(
+                `<div>
+                     🍷 Fall Creek Vineyards Driftwood — Driftwood
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a997dd07705656bad322b2765437e260 = L.circleMarker(
+                [30.27646, -98.40809],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_c899096364b475c5ef3b27db2c548bc9 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_d2507c28bc43215773a1132ed5cdb35c = $(`<div id="html_d2507c28bc43215773a1132ed5cdb35c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Farmhouse Vineyards         </h4>         <b>📍 402 E Main St, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Wed-Thur 12pm-6pm, Fri-Sat 11am-6pm, Sun 12pm-6pm, Mon-Tue CLOSED<br>         <br><span style='font-size: 12px;'>In 2023/24 Multiple award recipients for outstanding “Natural Resources Conservation” reflecting our deep-rooted history & love for the land. FHV offers a Tasting House + the only Private “Airstream” tasting in “TX Wine Country.” Indulgent charcuteri...</span>         <br><a href='https://www.farmhousevineyard.com/Visit/Marketplace-Tasting-Room' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_c899096364b475c5ef3b27db2c548bc9.setContent(html_d2507c28bc43215773a1132ed5cdb35c);
+            
+        
+
+        circle_marker_a997dd07705656bad322b2765437e260.bindPopup(popup_c899096364b475c5ef3b27db2c548bc9)
+        ;
+
+        
+    
+    
+            circle_marker_a997dd07705656bad322b2765437e260.bindTooltip(
+                `<div>
+                     🍷 Farmhouse Vineyards — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f4cf436726c71b0bf2018b878f34f232 = L.circleMarker(
+                [31.307199, -98.304125],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_eb633f4fda972c3c77f5ccef41708470 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_fce56cbbf0bba975a1f8142447904c6f = $(`<div id="html_fce56cbbf0bba975a1f8142447904c6f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Fiesta Winery Lometa         </h4>         <b>📍 18727 Farm to Market 580, Lometa, Texas 76853</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 10-5, Fri-Sat 10-6, Sun 12-5<br>         <br><span style='font-size: 12px;'>This Flagship Fiesta Winery location, including production facilities, our estate vineyard, and primary offices, offers a front-row seat to picturesque views you can only experience in the northern Hill Country. We are open daily to bring you superio...</span>         <br><a href='http://www.fiestawinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_eb633f4fda972c3c77f5ccef41708470.setContent(html_fce56cbbf0bba975a1f8142447904c6f);
+            
+        
+
+        circle_marker_f4cf436726c71b0bf2018b878f34f232.bindPopup(popup_eb633f4fda972c3c77f5ccef41708470)
+        ;
+
+        
+    
+    
+            circle_marker_f4cf436726c71b0bf2018b878f34f232.bindTooltip(
+                `<div>
+                     🍷 Fiesta Winery Lometa — Lometa
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_61a36528ebfe70d1b1fe3a765ce06c1c = L.circleMarker(
+                [30.23314, -98.82446],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_05f31643d6898760e8b5f72999f7c57a = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_8ad5ffd60b2150bd8e7856313f5aa2ea = $(`<div id="html_8ad5ffd60b2150bd8e7856313f5aa2ea" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Fiesta Winery at Arch Ray         </h4>         <b>📍 312 Schmidtzinsky Rd, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Sun 11-6<br>         <br><span style='font-size: 12px;'>Located at Arch Ray, one of Fredericksburg’s newest hotspots, Fiesta Winery at Arch Ray offers a vast wine selection in a welcoming atmosphere, where everyone is sure to find a reason to Fiesta. Visit our secondary Fredericksburg tasting room on Main...</span>         <br><a href='https://www.fiestawinery.com/about-290' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_05f31643d6898760e8b5f72999f7c57a.setContent(html_8ad5ffd60b2150bd8e7856313f5aa2ea);
+            
+        
+
+        circle_marker_61a36528ebfe70d1b1fe3a765ce06c1c.bindPopup(popup_05f31643d6898760e8b5f72999f7c57a)
+        ;
+
+        
+    
+    
+            circle_marker_61a36528ebfe70d1b1fe3a765ce06c1c.bindTooltip(
+                `<div>
+                     🍷 Fiesta Winery at Arch Ray — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f3eff23d12f809b2981be0474416048d = L.circleMarker(
+                [30.481187, -98.044419],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_97d94c486b71f6c3fc6645a2c8cd5749 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_8e81885189f54435da7f749faf75d5cc = $(`<div id="html_8e81885189f54435da7f749faf75d5cc" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Flat Creek Estate         </h4>         <b>📍 24912 Singleton Bend E, Marble Falls, Texas 78654</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Fri 12-7, Sat 11-7, Sun 11-6<br>         <br><span style='font-size: 12px;'>Located on the northshore of Lake Travis, Flat Creek encompasses an 80 acre estate with a full-service restaurant, a dedicated tasting room and an expansive outdoor pavilion with live music every weekend. With plenty of outdoor space, it´s the perfec...</span>         <br><a href='http://www.flatcreekestate.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_97d94c486b71f6c3fc6645a2c8cd5749.setContent(html_8e81885189f54435da7f749faf75d5cc);
+            
+        
+
+        circle_marker_f3eff23d12f809b2981be0474416048d.bindPopup(popup_97d94c486b71f6c3fc6645a2c8cd5749)
+        ;
+
+        
+    
+    
+            circle_marker_f3eff23d12f809b2981be0474416048d.bindTooltip(
+                `<div>
+                     🍷 Flat Creek Estate — Marble Falls
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_23859659eee0fffadadfda28496cb33e = L.circleMarker(
+                [30.276971, -98.87538],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_d36ce6fddd855ee7ab7b88898027c6f2 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_469dca5a3827916c58ebd7283ae28754 = $(`<div id="html_469dca5a3827916c58ebd7283ae28754" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Fredericksburg Winery         </h4>         <b>📍 247 W Main St, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 10-5:30, Fri-Sat 10-7:30, Sun 12-5:30<br>         <br><span style='font-size: 12px;'>We make wine for everybody and walk-ins are always welcome! Our family has been making wine from 100% Texas grapes on Main Street since 1996. You’ll find a complete spectrum of reds and whites, drys and sweets, and late-harvest desserts. We believe t...</span>         <br><a href='http://www.fbgwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_d36ce6fddd855ee7ab7b88898027c6f2.setContent(html_469dca5a3827916c58ebd7283ae28754);
+            
+        
+
+        circle_marker_23859659eee0fffadadfda28496cb33e.bindPopup(popup_d36ce6fddd855ee7ab7b88898027c6f2)
+        ;
+
+        
+    
+    
+            circle_marker_23859659eee0fffadadfda28496cb33e.bindTooltip(
+                `<div>
+                     🍷 Fredericksburg Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_46c31780bc1a2e68108933ca04b4e0cd = L.circleMarker(
+                [30.221409, -98.720376],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_8d7034d138d60689d8872b7b55d873dd = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_00c12c51566d4f485ab17d1af96606b1 = $(`<div id="html_00c12c51566d4f485ab17d1af96606b1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Grape Creek Vineyards         </h4>         <b>📍 10587 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: 11-5:30 Daily<br>         <br><span style='font-size: 12px;'>An oasis for wine explorers. Experience 25 acres of idyllic vineyards and Tuscan-inspired tasting rooms paired with our 90+ point wines at this ultimate wine destination. Sample our portfolio of wines during a tasting or guided winery tour, or elevat...</span>         <br><a href='http://www.grapecreek.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_8d7034d138d60689d8872b7b55d873dd.setContent(html_00c12c51566d4f485ab17d1af96606b1);
+            
+        
+
+        circle_marker_46c31780bc1a2e68108933ca04b4e0cd.bindPopup(popup_8d7034d138d60689d8872b7b55d873dd)
+        ;
+
+        
+    
+    
+            circle_marker_46c31780bc1a2e68108933ca04b4e0cd.bindTooltip(
+                `<div>
+                     🍷 Grape Creek Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f8cde8b6fe65416eda4485c285b7a1f6 = L.circleMarker(
+                [30.27304, -98.87024],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_7907059ba7bb60bc0385193d42b289ac = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_155cf30a1b3a55306898b8973988117a = $(`<div id="html_155cf30a1b3a55306898b8973988117a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Grape Creek on Main         </h4>         <b>📍 223 E Main St, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: 11-5:30 Daily<br>         <br><span style='font-size: 12px;'>Sample wines in our historic upscale urban tasting room in downtown Fredericksburg. Our unique tasting experiences allow you to try our diverse wine collections, including Heath Sparkling Wines, Invention Vineyards, Jenblossom Cellars and Grape Creek...</span>         <br><a href='https://www.grapecreek.com/fredericksburg-on-main/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_7907059ba7bb60bc0385193d42b289ac.setContent(html_155cf30a1b3a55306898b8973988117a);
+            
+        
+
+        circle_marker_f8cde8b6fe65416eda4485c285b7a1f6.bindPopup(popup_7907059ba7bb60bc0385193d42b289ac)
+        ;
+
+        
+    
+    
+            circle_marker_f8cde8b6fe65416eda4485c285b7a1f6.bindTooltip(
+                `<div>
+                     🍷 Grape Creek on Main — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e8cf51bb6fd0b18d16bcfac4422ce04f = L.circleMarker(
+                [30.30723, -98.17396],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_af674a47f1cf2bb3e1d0c104fddeaf46 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_72d0a3835fdd8b79b3d8bd73e3d1c7d4 = $(`<div id="html_72d0a3835fdd8b79b3d8bd73e3d1c7d4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Hawk's Shadow Estate Winery         </h4>         <b>📍 7500 McGregor Ln, Dripping Springs, Texas 78620</b><br>         <b>⏰ Hours:</b> HOURS: 11am-5pm Daily<br>         <br><span style='font-size: 12px;'>100% Texas Grown. At Hawk’s Shadow, you are greeted by our family & commanding vistas of vineyard & Texas Hill Country. Wine tasting at Hawk’s Shadow features relaxed seating where you will enjoy an eclectic mix of dry complex whites, rich European s...</span>         <br><a href='http://www.hawksshadow.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_af674a47f1cf2bb3e1d0c104fddeaf46.setContent(html_72d0a3835fdd8b79b3d8bd73e3d1c7d4);
+            
+        
+
+        circle_marker_e8cf51bb6fd0b18d16bcfac4422ce04f.bindPopup(popup_af674a47f1cf2bb3e1d0c104fddeaf46)
+        ;
+
+        
+    
+    
+            circle_marker_e8cf51bb6fd0b18d16bcfac4422ce04f.bindTooltip(
+                `<div>
+                     🍷 Hawk's Shadow Estate Winery — Dripping Springs
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c4a802ee5a0b54c1968db9f41ed75530 = L.circleMarker(
+                [30.221091, -98.719537],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_7e0810b7cde5ea35669ba23ea135259b = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_f9f7e8da6bc1665a0f23b14dc4996d50 = $(`<div id="html_f9f7e8da6bc1665a0f23b14dc4996d50" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Heath Sparkling Wines         </h4>         <b>📍 10591 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: 11-5:30 Daily<br>         <br><span style='font-size: 12px;'>90+ point sparkling wines paired with Chef-inspired small bites. Experience this unique, multi-sensory wine tasting in our architecturally stunning tasting room with panoramic vineyard views. Learn about the art of sparkling winemaking through a virt...</span>         <br><a href='https://www.heathsparkling.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_7e0810b7cde5ea35669ba23ea135259b.setContent(html_f9f7e8da6bc1665a0f23b14dc4996d50);
+            
+        
+
+        circle_marker_c4a802ee5a0b54c1968db9f41ed75530.bindPopup(popup_7e0810b7cde5ea35669ba23ea135259b)
+        ;
+
+        
+    
+    
+            circle_marker_c4a802ee5a0b54c1968db9f41ed75530.bindTooltip(
+                `<div>
+                     🍷 Heath Sparkling Wines — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ccb9ac6e05456693d42936081230a467 = L.circleMarker(
+                [30.222435, -98.693811],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_e8b930f29ff9480c13f89e4ba00514cd = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_9dc901f505906ea55b5d098b366e469a = $(`<div id="html_9dc901f505906ea55b5d098b366e469a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Hilmy Cellars         </h4>         <b>📍 12346 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Wed 11-5, Thur-Sun 11-6<br>         <br><span style='font-size: 12px;'>Hilmy Cellars is a family-owned, artisan Texas winery. We specialize in producing wines of the highest quality using traditional European techniques and focusing on hot-weather varietals, which harness the terroir of Texas. Our team will guide you th...</span>         <br><a href='http://www.hilmywine.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_e8b930f29ff9480c13f89e4ba00514cd.setContent(html_9dc901f505906ea55b5d098b366e469a);
+            
+        
+
+        circle_marker_ccb9ac6e05456693d42936081230a467.bindPopup(popup_e8b930f29ff9480c13f89e4ba00514cd)
+        ;
+
+        
+    
+    
+            circle_marker_ccb9ac6e05456693d42936081230a467.bindTooltip(
+                `<div>
+                     🍷 Hilmy Cellars — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_0ad45159bd6c24172c0d5149417ac495 = L.circleMarker(
+                [30.241867, -98.568599],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_8cf4e708950a2477258ce8d066bcd54e = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_23583fb5c1df8c34b2e14a263836a6d4 = $(`<div id="html_23583fb5c1df8c34b2e14a263836a6d4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Hye Meadow Winery         </h4>         <b>📍 10257 West, US-290, Hye, Texas 78635</b><br>         <b>⏰ Hours:</b> HOURS: Mon & Wed-Thur 11-5, Fri-Sat 11-6, Sun 12-5<br>         <br><span style='font-size: 12px;'>Visit the Batek’s winery & vineyard on 62 oak-shaded acres in Hye, betwixt Johnson City & Fredericksburg. Enjoy 100% Texas wine made onsite by our hands, nibble on a cheese plate or learn more on a winery tour about our big reds! Our tasting room loo...</span>         <br><a href='http://www.hyemeadow.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_8cf4e708950a2477258ce8d066bcd54e.setContent(html_23583fb5c1df8c34b2e14a263836a6d4);
+            
+        
+
+        circle_marker_0ad45159bd6c24172c0d5149417ac495.bindPopup(popup_8cf4e708950a2477258ce8d066bcd54e)
+        ;
+
+        
+    
+    
+            circle_marker_0ad45159bd6c24172c0d5149417ac495.bindTooltip(
+                `<div>
+                     🍷 Hye Meadow Winery — Hye
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a4d0341b588a680482cc83cd34b2d4cb = L.circleMarker(
+                [30.22705, -98.91369],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_2df0dd4a7f8a26884db90956b595ed9e = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_43023a76e8a08174c5a5255ac728115e = $(`<div id="html_43023a76e8a08174c5a5255ac728115e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Invention Vineyards         </h4>         <b>📍 4222 S State Hwy 16, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: 11-5:30 Daily<br>         <br><span style='font-size: 12px;'>Everything you're looking for in a Texas winery located just 5 minutes from downtown Fredericksburg. Experience 35 acres of estate vineyards, a stunning, industrially-chic tasting room and 90+ point wine collection. Enjoy sweeping views of the vineya...</span>         <br><a href='https://inventionvineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_2df0dd4a7f8a26884db90956b595ed9e.setContent(html_43023a76e8a08174c5a5255ac728115e);
+            
+        
+
+        circle_marker_a4d0341b588a680482cc83cd34b2d4cb.bindPopup(popup_2df0dd4a7f8a26884db90956b595ed9e)
+        ;
+
+        
+    
+    
+            circle_marker_a4d0341b588a680482cc83cd34b2d4cb.bindTooltip(
+                `<div>
+                     🍷 Invention Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a556b52d3a7bedffe19d309572e451a1 = L.circleMarker(
+                [30.22305, -98.72696],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_f1b5f8a29c90e430f2b187f2846e39b1 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_5592c515717f0c6acb2c2481319c8732 = $(`<div id="html_5592c515717f0c6acb2c2481319c8732" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Inwood Estates Vineyards         </h4>         <b>📍 10303 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Fri & Sat 11-6, Sun-Thur 11-5<br>         <br><span style='font-size: 12px;'>Named “Top 101 Wineries in America” by the Daily Meal, NY, serving 100% Texas’ finest wines. Winemaker Dan Gatlin, now in his 43rd year, who pioneered Tempranillo in Texas and son, Spencer Gatlin in his 12th year, have become a Father-Son Team and kn...</span>         <br><a href='http://www.inwoodwines.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_f1b5f8a29c90e430f2b187f2846e39b1.setContent(html_5592c515717f0c6acb2c2481319c8732);
+            
+        
+
+        circle_marker_a556b52d3a7bedffe19d309572e451a1.bindPopup(popup_f1b5f8a29c90e430f2b187f2846e39b1)
+        ;
+
+        
+    
+    
+            circle_marker_a556b52d3a7bedffe19d309572e451a1.bindTooltip(
+                `<div>
+                     🍷 Inwood Estates Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_69cbab33d8903e725454de87428d236c = L.circleMarker(
+                [30.263861, -98.847685],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_0b49ef773f6e458a65b56d77b7d19d32 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_ebaeceb8d4e5cb874a1448107ecc915c = $(`<div id="html_ebaeceb8d4e5cb874a1448107ecc915c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Kalasi Cellars         </h4>         <b>📍 414 Goehmann Ln, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Fri-Sat 11-6, Sun-Thur 11-5<br>         <br><span style='font-size: 12px;'>For five generations, our family has been farming various crops in India. Today, we’re keeping that heritage alive in Texas. At our boutique winery located just minutes from downtown Fredericksburg, we’ve set out to create world-class Texas wines - s...</span>         <br><a href='http://www.kalasicellars.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_0b49ef773f6e458a65b56d77b7d19d32.setContent(html_ebaeceb8d4e5cb874a1448107ecc915c);
+            
+        
+
+        circle_marker_69cbab33d8903e725454de87428d236c.bindPopup(popup_0b49ef773f6e458a65b56d77b7d19d32)
+        ;
+
+        
+    
+    
+            circle_marker_69cbab33d8903e725454de87428d236c.bindTooltip(
+                `<div>
+                     🍷 Kalasi Cellars — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d81876c27acf00949ee37ddd17cbd599 = L.circleMarker(
+                [30.033261, -99.124406],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_a11aa885ba08f7eeec8eafcb2e5b97e3 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_f7e51d20017c08b2053e575dae4bb910 = $(`<div id="html_f7e51d20017c08b2053e575dae4bb910" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Kerrville Hills Winery         </h4>         <b>📍 2100 E Main Street, Kerrville, Texas 78028</b><br>         <b>⏰ Hours:</b> HOURS: Fri-Sat 1-7pm, Sun 1-6pm<br>         <br><span style='font-size: 12px;'>Kerrville Hills Winery was one of the first Hill Country Wineries opening in 2008. Kerrville Hills renowned winemaker, John Rivenburgh, is dedicated to handcrafted wines of notoriety and traditional winemaking. Now located on the majestic Schreiner U...</span>         <br><a href='http://kerrvillehillswinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_a11aa885ba08f7eeec8eafcb2e5b97e3.setContent(html_f7e51d20017c08b2053e575dae4bb910);
+            
+        
+
+        circle_marker_d81876c27acf00949ee37ddd17cbd599.bindPopup(popup_a11aa885ba08f7eeec8eafcb2e5b97e3)
+        ;
+
+        
+    
+    
+            circle_marker_d81876c27acf00949ee37ddd17cbd599.bindTooltip(
+                `<div>
+                     🍷 Kerrville Hills Winery — Kerrville
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dd1e8f86628e78794ea62093584103da = L.circleMarker(
+                [30.236344, -98.597684],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_cb3ae4a2cec00f2413e2a4a2b3451ad3 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_90b56cd423b7923a4ed79e123d24e752 = $(`<div id="html_90b56cd423b7923a4ed79e123d24e752" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             K Estate         </h4>         <b>📍 18421 E, US-290, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: 11am - 5:30pm Daily<br>         <br><span style='font-size: 12px;'>A captivating wine experience awaits at K Estate complete with lush estate vineyards, a production winery and Texas wines. Take in the stunning vineyard views during any of our tasting experiences including a guided tasting of current vintages or a p...</span>         <br><a href='http://www.kuhlmancellars.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_cb3ae4a2cec00f2413e2a4a2b3451ad3.setContent(html_90b56cd423b7923a4ed79e123d24e752);
+            
+        
+
+        circle_marker_dd1e8f86628e78794ea62093584103da.bindPopup(popup_cb3ae4a2cec00f2413e2a4a2b3451ad3)
+        ;
+
+        
+    
+    
+            circle_marker_dd1e8f86628e78794ea62093584103da.bindTooltip(
+                `<div>
+                     🍷 K Estate — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3cb85679ee3dd75fc1bf2725082e19a8 = L.circleMarker(
+                [30.14032, -98.53027],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_832e8eccebdd55143a2d27cc4efb9ee1 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_d1147f3f23bbfcac07d4fd8d270367c7 = $(`<div id="html_d1147f3f23bbfcac07d4fd8d270367c7" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             La Vie Estate Winery         </h4>         <b>📍 9560 RR 1623, Blanco, Texas 78606</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Sun 11-6pm, Sun 12-5pm.  Changes in summer months, see website.<br>         <br><span style='font-size: 12px;'>La Vie Estate overlooks the stunning Blanco River Valley. The terraced terrain provides amazing views and breezes, reminiscent of lakeside European vineyards. The Lookout Tasting Room features a rustic atmosphere with a large deck and silo gazebo, pe...</span>         <br><a href='https://LaVieEstate.com' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_832e8eccebdd55143a2d27cc4efb9ee1.setContent(html_d1147f3f23bbfcac07d4fd8d270367c7);
+            
+        
+
+        circle_marker_3cb85679ee3dd75fc1bf2725082e19a8.bindPopup(popup_832e8eccebdd55143a2d27cc4efb9ee1)
+        ;
+
+        
+    
+    
+            circle_marker_3cb85679ee3dd75fc1bf2725082e19a8.bindTooltip(
+                `<div>
+                     🍷 La Vie Estate Winery — Blanco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3e7213a28f0690ff6ccab1559d0548bc = L.circleMarker(
+                [30.264587, -98.458479],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_c257a6535af551d1586959e58bab95ae = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_adbec97de9db5d3a1484b44a69a30fcf = $(`<div id="html_adbec97de9db5d3a1484b44a69a30fcf" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Lewis Wines         </h4>         <b>📍 3209 US-290, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Fri-Sun 10:30-5, accept walk-ins & by appointment<br>         <br><span style='font-size: 12px;'>Established in 2010 by Doug Lewis and Duncan Mcnabb, Lewis Wines makes 100% Texas wine with a mindset that wine is made in the vineyard. We source our grapes from all over Texas and work closely with our grape growers to produce wines that truly high...</span>         <br><a href='http://www.lewiswines.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_c257a6535af551d1586959e58bab95ae.setContent(html_adbec97de9db5d3a1484b44a69a30fcf);
+            
+        
+
+        circle_marker_3e7213a28f0690ff6ccab1559d0548bc.bindPopup(popup_c257a6535af551d1586959e58bab95ae)
+        ;
+
+        
+    
+    
+            circle_marker_3e7213a28f0690ff6ccab1559d0548bc.bindTooltip(
+                `<div>
+                     🍷 Lewis Wines — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_45dc8f69119eeca449640dffaab850ed = L.circleMarker(
+                [30.269481, -98.876077],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_6ad7401587f8c48968b9519adb25e8fe = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_2f97d21bf9cf6d35ddefc4d9ceae65f0 = $(`<div id="html_2f97d21bf9cf6d35ddefc4d9ceae65f0" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Limestone Terrace Vineyard         </h4>         <b>📍 113 E Park St, Ste 300, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Mon 11-5:30<br>         <br><span style='font-size: 12px;'>Limestone Terrace Vineyard is just a short distance off Main Street in downtown Fredericksburg. We craft bold, Mediterranean-style wines from 100% Texas- grown grapes sourced from both the Hill Country and High Plains. Visit our shared tasting room w...</span>         <br><a href='http://www.limestoneterrace.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_6ad7401587f8c48968b9519adb25e8fe.setContent(html_2f97d21bf9cf6d35ddefc4d9ceae65f0);
+            
+        
+
+        circle_marker_45dc8f69119eeca449640dffaab850ed.bindPopup(popup_6ad7401587f8c48968b9519adb25e8fe)
+        ;
+
+        
+    
+    
+            circle_marker_45dc8f69119eeca449640dffaab850ed.bindTooltip(
+                `<div>
+                     🍷 Limestone Terrace Vineyard — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a62c21b633b9f5a106beda79c206101b = L.circleMarker(
+                [30.22067, -98.802904],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_264ce34c27b7efaab330cda40a761bee = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_247de2d38b4e2d17417b6e8bfb84bcf3 = $(`<div id="html_247de2d38b4e2d17417b6e8bfb84bcf3" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Longhorn Cellars         </h4>         <b>📍 315 Farm to Market 1376, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thur 12-4:30, Fri 11-5:30, Sat 10-6, Sun 11-5<br>         <br><span style='font-size: 12px;'>Longhorn Cellars is a boutique winery featuring wines produced and vinted in the Texas Hill Country. Order wines by the glass and enjoy our nice patio seating or lounge comfortably in our spacious, ranch inspired tasting room. Visit Brix and Tannins,...</span>         <br><a href='http://www.longhorncellars.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_264ce34c27b7efaab330cda40a761bee.setContent(html_247de2d38b4e2d17417b6e8bfb84bcf3);
+            
+        
+
+        circle_marker_a62c21b633b9f5a106beda79c206101b.bindPopup(popup_264ce34c27b7efaab330cda40a761bee)
+        ;
+
+        
+    
+    
+            circle_marker_a62c21b633b9f5a106beda79c206101b.bindTooltip(
+                `<div>
+                     🍷 Longhorn Cellars — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_21fc17ba34970b4821e2aeb91b038112 = L.circleMarker(
+                [30.276727, -98.411108],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_1b93af208aa10d3b12c9fbd8adf0acc1 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_986c9ef58c267f026e459bd1c75cad44 = $(`<div id="html_986c9ef58c267f026e459bd1c75cad44" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Lost Draw Wines         </h4>         <b>📍 1686 US-29, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> Mon - Wed: 12-5PM, Thur - Sun: 10am-6pm<br>         <br><span style='font-size: 12px;'>Lost Draw is a fully integrated vineyard and winery operation that prides itself in a farming first approach to all aspects of production. We are committed to farming our own grapes to ensure we consistently produce the highest quality Texas-grown wi...</span>         <br><a href='https://lostdrawcellars.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_1b93af208aa10d3b12c9fbd8adf0acc1.setContent(html_986c9ef58c267f026e459bd1c75cad44);
+            
+        
+
+        circle_marker_21fc17ba34970b4821e2aeb91b038112.bindPopup(popup_1b93af208aa10d3b12c9fbd8adf0acc1)
+        ;
+
+        
+    
+    
+            circle_marker_21fc17ba34970b4821e2aeb91b038112.bindTooltip(
+                `<div>
+                     🍷 Lost Draw Wines — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_8a95bb91caf140e3a607d3d7d9987cd6 = L.circleMarker(
+                [30.22679, -98.62621],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_66ec547d536c632196553bfe25f6dd0a = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_b078773c3af50d03a51c63037de8e079 = $(`<div id="html_b078773c3af50d03a51c63037de8e079" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Meierstone Vineyards         </h4>         <b>📍 573 Meier-Stone Rd, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Fri 1-5, Sat-Sun 11-5<br>         <br><span style='font-size: 12px;'>Meierstone Vineyards is a boutique, family-owned winery with elevated wine and deep historical roots. The tasting room resides on the fifth generation, 555-acre working Meierstone Farm & Ranch between Stonewall and Hye. With 100% Texas grapes, female...</span>         <br><a href='http://www.meierstonevineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_66ec547d536c632196553bfe25f6dd0a.setContent(html_b078773c3af50d03a51c63037de8e079);
+            
+        
+
+        circle_marker_8a95bb91caf140e3a607d3d7d9987cd6.bindPopup(popup_66ec547d536c632196553bfe25f6dd0a)
+        ;
+
+        
+    
+    
+            circle_marker_8a95bb91caf140e3a607d3d7d9987cd6.bindTooltip(
+                `<div>
+                     🍷 Meierstone Vineyards — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_903c00c1d45de0005eedc077b1ef7a40 = L.circleMarker(
+                [30.224867, -98.73267],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_d61a5c16c85c20b9c02be40bcf783c75 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_acbd078ed2bc9607a559ac720375b675 = $(`<div id="html_acbd078ed2bc9607a559ac720375b675" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Messina Hof Hill Country Winery         </h4>         <b>📍 9996 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Tue-Sun 12-6<br>         <br><span style='font-size: 12px;'>Exceptional Texas wine from the most awarded winery in Texas. Messina Hof Hill Country Winery is the perfect stop to relax in beautiful Hill Country. Featuring a vineyard, spacious tasting room, covered patios, and the largest portfolio of premium Te...</span>         <br><a href='https://www.messinahof.com/hill-country-fredericksburg/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_d61a5c16c85c20b9c02be40bcf783c75.setContent(html_acbd078ed2bc9607a559ac720375b675);
+            
+        
+
+        circle_marker_903c00c1d45de0005eedc077b1ef7a40.bindPopup(popup_d61a5c16c85c20b9c02be40bcf783c75)
+        ;
+
+        
+    
+    
+            circle_marker_903c00c1d45de0005eedc077b1ef7a40.bindTooltip(
+                `<div>
+                     🍷 Messina Hof Hill Country Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e07653449fdb4d7e0cd7a8559bfcf811 = L.circleMarker(
+                [30.228331, -98.845815],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_2bccc542060954b173dc410e550c1e01 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_fd79d925acdfe463baf5b14687107067 = $(`<div id="html_fd79d925acdfe463baf5b14687107067" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Michael Ros Winery         </h4>         <b>📍 982 Old San Antonio Rd, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Thurs 12-7pm, Fri-Sat 11-6pm, Sun 12-5pm<br>         <br><span style='font-size: 12px;'>Michael Ros Winery is a family-owned boutique winery dedicated to crafting high quality 100% Texas wine. Our tasting room, located just 1 mile off Hwy 290 on 38 scenic acres, offers a peaceful escape from the hustle and bustle. Surrounded by nature, ...</span>         <br><a href='https://michaelroswinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_2bccc542060954b173dc410e550c1e01.setContent(html_fd79d925acdfe463baf5b14687107067);
+            
+        
+
+        circle_marker_e07653449fdb4d7e0cd7a8559bfcf811.bindPopup(popup_2bccc542060954b173dc410e550c1e01)
+        ;
+
+        
+    
+    
+            circle_marker_e07653449fdb4d7e0cd7a8559bfcf811.bindTooltip(
+                `<div>
+                     🍷 Michael Ros Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_0b6f9c162304bbfa94ce0fe68c929eaa = L.circleMarker(
+                [30.187459, -98.590077],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_6069e5e41656be97b21e394e7cb5b83e = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_e8ef1511eede6d0eedfaa65f12a52a7d = $(`<div id="html_e8ef1511eede6d0eedfaa65f12a52a7d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Narrow Path Winery         </h4>         <b>📍 6331 Ranch Rd 1623, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Fri 11-5:30, Sun 12-5:30, Mon 11-5:30<br>         <br><span style='font-size: 12px;'>Narrow Path Winery and Vineyard is nestled in the hills above the Williams Creek Valley set away from the hurried pace of the 290 Wine Road. Come take the time to enjoy award winning wines and spectacular views. Traditionally styled wines are contras...</span>         <br><a href='http://narrowpathwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_6069e5e41656be97b21e394e7cb5b83e.setContent(html_e8ef1511eede6d0eedfaa65f12a52a7d);
+            
+        
+
+        circle_marker_0b6f9c162304bbfa94ce0fe68c929eaa.bindPopup(popup_6069e5e41656be97b21e394e7cb5b83e)
+        ;
+
+        
+    
+    
+            circle_marker_0b6f9c162304bbfa94ce0fe68c929eaa.bindTooltip(
+                `<div>
+                     🍷 Narrow Path Winery — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_56052973385da4a0f96ec4e008c361d7 = L.circleMarker(
+                [30.26813, -98.39772],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_d5c23c2728135a56fac27bcde7520d24 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_ecf79f9e75ed796e1405f67f649fe369 = $(`<div id="html_ecf79f9e75ed796e1405f67f649fe369" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Pebble Rock Cellars         </h4>         <b>📍 506 US 281, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Sat 11-5pm, Sun 12-5pm. Tastings by appointment only. Will accept walk-ins if space available.<br>         <br><span style='font-size: 12px;'>Discover our quaint tasting room hidden in plain sight in Johnson City. We offer an intimate and welcoming wine tasting experience, whether you're a seasoned connoisseur or just beginning your wine journey. Tastings last an hour to an hour and fiftee...</span>         <br><a href='https://pebblerockcellars.wine' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_d5c23c2728135a56fac27bcde7520d24.setContent(html_ecf79f9e75ed796e1405f67f649fe369);
+            
+        
+
+        circle_marker_56052973385da4a0f96ec4e008c361d7.bindPopup(popup_d5c23c2728135a56fac27bcde7520d24)
+        ;
+
+        
+    
+    
+            circle_marker_56052973385da4a0f96ec4e008c361d7.bindTooltip(
+                `<div>
+                     🍷 Pebble Rock Cellars — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_322c82169648533ce23a4cf22327696e = L.circleMarker(
+                [30.200989, -98.655168],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_12989e239f550c768af930b301049529 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_d8843121925fe17649bf416653a8e696 = $(`<div id="html_d8843121925fe17649bf416653a8e696" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Pedernales Cellars         </h4>         <b>📍 2916 Upper Albert Rd, Stonewall, Texas 78671</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Thu 10-5 ,Fri-Sat 10-6, Sun 12-5<br>         <br><span style='font-size: 12px;'>Celebrating a 30-year grape growing tradition, Pedernales Cellars is committed to providing visitors with an exceptional, wine country experience. Enjoy the panoramic views from our inviting tree lined deck, while sipping wines crafted with a sustain...</span>         <br><a href='http://www.pedernalescellars.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_12989e239f550c768af930b301049529.setContent(html_d8843121925fe17649bf416653a8e696);
+            
+        
+
+        circle_marker_322c82169648533ce23a4cf22327696e.bindPopup(popup_12989e239f550c768af930b301049529)
+        ;
+
+        
+    
+    
+            circle_marker_322c82169648533ce23a4cf22327696e.bindTooltip(
+                `<div>
+                     🍷 Pedernales Cellars — Stonewall
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c267bb1197c3d9e5ee9e28e166cf4f3e = L.circleMarker(
+                [30.248554, -98.532992],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_6c441f2d10c5b02f8e2f70af1d17a37d = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0b59190b1750c282d72b40c94266cd6e = $(`<div id="html_0b59190b1750c282d72b40c94266cd6e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Pontotoc Vineyard Picnic Table         </h4>         <b>📍 7899 US Hwy 290, Hye, Texas 78635</b><br>         <b>⏰ Hours:</b> HOURS: Fri-Sat 11-5, Sun 12-5<br>         <br><span style='font-size: 12px;'>100% TEXAS HILL COUNTRY WINE: Picnic Table is housed in a refurbished 1940s gas station amidst a stand of live oaks on the Texas Wine Trail and provides a roadside park setting for sharing a picnic of homemade food and local wine. Our mission is to m...</span>         <br><a href='http://pontotocvineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_6c441f2d10c5b02f8e2f70af1d17a37d.setContent(html_0b59190b1750c282d72b40c94266cd6e);
+            
+        
+
+        circle_marker_c267bb1197c3d9e5ee9e28e166cf4f3e.bindPopup(popup_6c441f2d10c5b02f8e2f70af1d17a37d)
+        ;
+
+        
+    
+    
+            circle_marker_c267bb1197c3d9e5ee9e28e166cf4f3e.bindTooltip(
+                `<div>
+                     🍷 Pontotoc Vineyard Picnic Table — Hye
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d2a55b3c0cdbf3773880bbcae689dc32 = L.circleMarker(
+                [30.252355, -98.546022],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_bb6e802cfb1eccb8cab992525860ddab = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_551aa1fe0f28d123a878077df4f2d42c = $(`<div id="html_551aa1fe0f28d123a878077df4f2d42c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Portree Cellars         </h4>         <b>📍 668 RR 1320, Johnson City, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon 11-5pm, Fri-Sat 11-6, Thur & Sun 12-5<br>         <br><span style='font-size: 12px;'>Enjoy breathtaking panoramic views of the hill country and our vineyards while relaxing with a glass of Portree Cellars wine in the comfort of our modern and inviting tasting room. Our boutique family-owned winery aims to please with award-winning wi...</span>         <br><a href='https://www.portreecellars.com' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_bb6e802cfb1eccb8cab992525860ddab.setContent(html_551aa1fe0f28d123a878077df4f2d42c);
+            
+        
+
+        circle_marker_d2a55b3c0cdbf3773880bbcae689dc32.bindPopup(popup_bb6e802cfb1eccb8cab992525860ddab)
+        ;
+
+        
+    
+    
+            circle_marker_d2a55b3c0cdbf3773880bbcae689dc32.bindTooltip(
+                `<div>
+                     🍷 Portree Cellars — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_93aa60dc51042646beed50795dcc7c42 = L.circleMarker(
+                [29.916038, -98.726443],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_3f158bde576a7e3ccc1128fb4aa42d87 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_03756ff153b65b9ef2c3994d09a8d7a5 = $(`<div id="html_03756ff153b65b9ef2c3994d09a8d7a5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Saint Tryphon Farm & Vineyards         </h4>         <b>📍 24 Wasp Creek Rd, Boerne, Texas 78006</b><br>         <b>⏰ Hours:</b> HOURS: Thur - Sun 1-6<br>         <br><span style='font-size: 12px;'>REAL. TEXAS. WINE. Saint Tryphon, patron of grape growers & gardeners lived in the 3rd century. At his namesake vineyard & winery we strive to honor his patronage in field & cellar. Our goal: place & pleasure from 100% Texas grapes. Our estate vineya...</span>         <br><a href='http://www.sainttryphon.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_3f158bde576a7e3ccc1128fb4aa42d87.setContent(html_03756ff153b65b9ef2c3994d09a8d7a5);
+            
+        
+
+        circle_marker_93aa60dc51042646beed50795dcc7c42.bindPopup(popup_3f158bde576a7e3ccc1128fb4aa42d87)
+        ;
+
+        
+    
+    
+            circle_marker_93aa60dc51042646beed50795dcc7c42.bindTooltip(
+                `<div>
+                     🍷 Saint Tryphon Farm & Vineyards — Boerne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_704af1b1eaab5c7f09b16388b75984df = L.circleMarker(
+                [30.263249, -98.463284],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_115518168ab28972c0668dcd2a3b19f8 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_b20d67a796b0edb8f2979b3b7b48a461 = $(`<div id="html_b20d67a796b0edb8f2979b3b7b48a461" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Siboney Cellars         </h4>         <b>📍 3427 W US-290, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Mon 12-5pm, Closed Tue-Wed, Thur 11-8pm, Fri-Sun 11-6pm<br>         <br><span style='font-size: 12px;'>A modern hillside winery overlooks the terraced estate vineyard. Every seat offers commanding Hill Country views. An All-Texas wine portfolio, by Barbara Lecuona, is the heart of a culinary-wine-cigar Culture Vibe unlike any other. Siboney. Just You ...</span>         <br><a href='https://SiboneyCellars.com' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_115518168ab28972c0668dcd2a3b19f8.setContent(html_b20d67a796b0edb8f2979b3b7b48a461);
+            
+        
+
+        circle_marker_704af1b1eaab5c7f09b16388b75984df.bindPopup(popup_115518168ab28972c0668dcd2a3b19f8)
+        ;
+
+        
+    
+    
+            circle_marker_704af1b1eaab5c7f09b16388b75984df.bindTooltip(
+                `<div>
+                     🍷 Siboney Cellars — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e2d8d0432a7285a26f16710fac9bbaac = L.circleMarker(
+                [30.225049, -98.716725],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_099a95816b4e7b1795de9a9802ee06b3 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_4f8a95f298d2c2c94a915b40d67be64b = $(`<div id="html_4f8a95f298d2c2c94a915b40d67be64b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Signor Vineyards         </h4>         <b>📍 362 Livesay Lane, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: 7 days/week. Sun-Thur 12-5pm, Fri-Sat 11-6pm.<br>         <br><span style='font-size: 12px;'>The Signors are a family of farmers, ranchers, and horticulturalists with a long history of working Texas lands. Signor Vineyards carries on that tradition in the Texas Hill Country, cultivating an appreciation of Texas agriculture for generations to...</span>         <br><a href='https://www.signorvineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_099a95816b4e7b1795de9a9802ee06b3.setContent(html_4f8a95f298d2c2c94a915b40d67be64b);
+            
+        
+
+        circle_marker_e2d8d0432a7285a26f16710fac9bbaac.bindPopup(popup_099a95816b4e7b1795de9a9802ee06b3)
+        ;
+
+        
+    
+    
+            circle_marker_e2d8d0432a7285a26f16710fac9bbaac.bindTooltip(
+                `<div>
+                     🍷 Signor Vineyards — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c3702afd6611694ccb654ba7658e1c5b = L.circleMarker(
+                [30.247958, -98.53922],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_708000efb801162e85ca77749b08937f = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_6caf4fc76489b4390652971cbf0df62d = $(`<div id="html_6caf4fc76489b4390652971cbf0df62d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Silver Dollar Winery         </h4>         <b>📍 8264 US-290, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Tue-Thur 11-6, Fri-Sat 11-8, Sun 11-6<br>         <br><span style='font-size: 12px;'>Since 2015, wine enthusiasts have enjoyed our over 30 sweet, semi-sweet & dry Award Winning White, Rose’ & Red wines at our Texas Family owned boutique winery in Johnson City/Hye. Experience our Bistro with Italian inspired charcuterie, appetizers, p...</span>         <br><a href='http://www.silverdollarwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_708000efb801162e85ca77749b08937f.setContent(html_6caf4fc76489b4390652971cbf0df62d);
+            
+        
+
+        circle_marker_c3702afd6611694ccb654ba7658e1c5b.bindPopup(popup_708000efb801162e85ca77749b08937f)
+        ;
+
+        
+    
+    
+            circle_marker_c3702afd6611694ccb654ba7658e1c5b.bindTooltip(
+                `<div>
+                     🍷 Silver Dollar Winery — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_00c7866bb3f0502d328c7472bdbf22fa = L.circleMarker(
+                [29.97204, -98.720959],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_d099d726190e9afb34aaa1e85aed10dc = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_fdc85d0d2a052231f6539d8778ba951c = $(`<div id="html_fdc85d0d2a052231f6539d8778ba951c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Sister Creek Vineyards         </h4>         <b>📍 1142 Sisterdale Rd, Boerne, Texas 78006</b><br>         <b>⏰ Hours:</b> HOURS: Open Daily, see website for operation hours<br>         <br><span style='font-size: 12px;'>Celebrating our 36th anniversary of producing award winning wines! Take this scenic route to Fredericksburg and visit an 1885 cotton gin in historic Sisterdale. Wines include Cabernet blends, Muscat Canelli, Chardonnay, Merlot and Sweet Sister Red....</span>         <br><a href='http://www.sistercreekvineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_d099d726190e9afb34aaa1e85aed10dc.setContent(html_fdc85d0d2a052231f6539d8778ba951c);
+            
+        
+
+        circle_marker_00c7866bb3f0502d328c7472bdbf22fa.bindPopup(popup_d099d726190e9afb34aaa1e85aed10dc)
+        ;
+
+        
+    
+    
+            circle_marker_00c7866bb3f0502d328c7472bdbf22fa.bindTooltip(
+                `<div>
+                     🍷 Sister Creek Vineyards — Boerne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_75e431be06d81bc12732c6aca67200c9 = L.circleMarker(
+                [30.217817, -98.717058],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_70336ebdb242a7f7194df9535d112b3a = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_9d153a951ca46c7a11e7b53b0362893f = $(`<div id="html_9d153a951ca46c7a11e7b53b0362893f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Slate Theory Winery         </h4>         <b>📍 10915 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Sun-Thur 12-5, Fri-Sat 11-7<br>         <br><span style='font-size: 12px;'>Slate Theory Winery invites guests to “Fill Your Head” and prescribes a full- sensory experience that manifests in the form of psychologically stimulating and award-winning wine. The tasting room is set to the sounds of modern music, enriched with pe...</span>         <br><a href='https://www.slatetheory.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_70336ebdb242a7f7194df9535d112b3a.setContent(html_9d153a951ca46c7a11e7b53b0362893f);
+            
+        
+
+        circle_marker_75e431be06d81bc12732c6aca67200c9.bindPopup(popup_70336ebdb242a7f7194df9535d112b3a)
+        ;
+
+        
+    
+    
+            circle_marker_75e431be06d81bc12732c6aca67200c9.bindTooltip(
+                `<div>
+                     🍷 Slate Theory Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_beb22ad1b6a96005bbb6b87ba8cb0808 = L.circleMarker(
+                [30.2347, -98.05021],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_5b2f8bf4e892e349851d44cb829b9066 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_f833730c75ac43bdcd4b72467aeece6f = $(`<div id="html_f833730c75ac43bdcd4b72467aeece6f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Solaro Estate Winery         </h4>         <b>📍 13111 Silver Creek Rd, Dripping Springs, Texas 78620</b><br>         <b>⏰ Hours:</b> HOURS: Thur 11-5, Fri-Sat 11-6, Sun-Mon 11-5<br>         <br><span style='font-size: 12px;'>In the beginning we wanted to be, above all else, authentic. Built on an ancient fossil bed, we produce int’l awarded wines. Named Texas Winery of the Year & Texas Hill Country Winery of the Year NYIWC, our working ranch, vineyards and winery in Drip...</span>         <br><a href='http://solaroestate.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_5b2f8bf4e892e349851d44cb829b9066.setContent(html_f833730c75ac43bdcd4b72467aeece6f);
+            
+        
+
+        circle_marker_beb22ad1b6a96005bbb6b87ba8cb0808.bindPopup(popup_5b2f8bf4e892e349851d44cb829b9066)
+        ;
+
+        
+    
+    
+            circle_marker_beb22ad1b6a96005bbb6b87ba8cb0808.bindTooltip(
+                `<div>
+                     🍷 Solaro Estate Winery — Dripping Springs
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_de9035d8871f7e832ab90bad2562d4d7 = L.circleMarker(
+                [30.45825, -98.19035],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_e2ee59cab0c7238f9a58e72e778952e2 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_ec267fa7d77b210fb8156b12829f0fd7 = $(`<div id="html_ec267fa7d77b210fb8156b12829f0fd7" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Spicewood Vineyards         </h4>         <b>📍 1419 Co Rd 409, Spicewood, Texas 78669</b><br>         <b>⏰ Hours:</b> HOURS: Open Daily 11-6<br>         <br><span style='font-size: 12px;'>Home of award-winning estate handcrafted wines from our 32 acre vineyard on site. Hwy 71 go south 7/10 mile on CR 408, then west 1.5 miles on CR 409. Tempranillo, Sauvignon Blanc and many other favorite varietals. Picnic on our veranda. Winemaker tou...</span>         <br><a href='http://www.spicewoodvineyards.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_e2ee59cab0c7238f9a58e72e778952e2.setContent(html_ec267fa7d77b210fb8156b12829f0fd7);
+            
+        
+
+        circle_marker_de9035d8871f7e832ab90bad2562d4d7.bindPopup(popup_e2ee59cab0c7238f9a58e72e778952e2)
+        ;
+
+        
+    
+    
+            circle_marker_de9035d8871f7e832ab90bad2562d4d7.bindTooltip(
+                `<div>
+                     🍷 Spicewood Vineyards — Spicewood
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_23ffa382e138de5b9b8457455006e243 = L.circleMarker(
+                [30.436496, -98.066071],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_429722cefcaa0ac2b2cdf6de770fd4d5 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_d0be28926e74699966bf290df47cb26f = $(`<div id="html_d0be28926e74699966bf290df47cb26f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Stone House Vineyard         </h4>         <b>📍 24350 Haynie Flat Rd, Spicewood, Texas 78669</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Mon, see website for hours<br>         <br><span style='font-size: 12px;'>Beautiful setting on Lake Travis surrounded by vineyards producing award-winning wines 35 minutes from Austin. The winery is constructed with massive limestone blocks, making it both functional and a building of artistic, architectural merit. First F...</span>         <br><a href='https://stonehousevineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_429722cefcaa0ac2b2cdf6de770fd4d5.setContent(html_d0be28926e74699966bf290df47cb26f);
+            
+        
+
+        circle_marker_23ffa382e138de5b9b8457455006e243.bindPopup(popup_429722cefcaa0ac2b2cdf6de770fd4d5)
+        ;
+
+        
+    
+    
+            circle_marker_23ffa382e138de5b9b8457455006e243.bindTooltip(
+                `<div>
+                     🍷 Stone House Vineyard — Spicewood
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a101e7c2d2f04ced381c39d7deb86563 = L.circleMarker(
+                [30.239224, -98.840027],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_bcdbf5cfa1e4233e078533027b4939ae = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_54c12d5d2b5e0fb5073945f07f24e18f = $(`<div id="html_54c12d5d2b5e0fb5073945f07f24e18f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Texas Heritage Vineyard         </h4>         <b>📍 3245 E US, US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Sun-Fri 12-5, Sat 10-6<br>         <br><span style='font-size: 12px;'>With wines made from 100% Texas grapes to celebrations of Texas History Days, Texas Heritage Vineyard is proud of their Texas roots! Not only do they have a beautiful hill country view off of their back deck, you can listen to Texas musicians playing...</span>         <br><a href='http://www.texasheritagevineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_bcdbf5cfa1e4233e078533027b4939ae.setContent(html_54c12d5d2b5e0fb5073945f07f24e18f);
+            
+        
+
+        circle_marker_a101e7c2d2f04ced381c39d7deb86563.bindPopup(popup_bcdbf5cfa1e4233e078533027b4939ae)
+        ;
+
+        
+    
+    
+            circle_marker_a101e7c2d2f04ced381c39d7deb86563.bindTooltip(
+                `<div>
+                     🍷 Texas Heritage Vineyard — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_93291460799398f42543cad1415e0ba0 = L.circleMarker(
+                [30.272176, -98.38221],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_bea8ba10375e32f62cf53b3fafb050d7 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_5f52e0c47ab42f30065f0548d7a3a486 = $(`<div id="html_5f52e0c47ab42f30065f0548d7a3a486" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Texas Hills Vineyard         </h4>         <b>📍 878 Ranch Rd 2766, Johnson City, Texas 78636</b><br>         <b>⏰ Hours:</b> HOURS: Sun-Mon 11-5, Tue-Wed CLOSED, Thur, Fri, Sat 11-8:30 (tasting room closes at 5:30, Speakeasy Red Room open until 8:30)<br>         <br><span style='font-size: 12px;'>The Texas Wine Trail Starts Here! Over the last 25 years, Texas Hills Vineyard has been one of the most award-winning wineries in the heart of the famed Texas Hill Country. Texas Hills founders started the Texas Wine Trail on their kitchen table. The...</span>         <br><a href='http://www.texashillsvineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_bea8ba10375e32f62cf53b3fafb050d7.setContent(html_5f52e0c47ab42f30065f0548d7a3a486);
+            
+        
+
+        circle_marker_93291460799398f42543cad1415e0ba0.bindPopup(popup_bea8ba10375e32f62cf53b3fafb050d7)
+        ;
+
+        
+    
+    
+            circle_marker_93291460799398f42543cad1415e0ba0.bindTooltip(
+                `<div>
+                     🍷 Texas Hills Vineyard — Johnson City
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5d5d281e328e5fd660e8a04abb214113 = L.circleMarker(
+                [30.224084, -98.726432],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_9301dd8262ec18e55dccacc596dafcc4 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_d5384ecc9a18e61fd97feeb87f27d9cb = $(`<div id="html_d5384ecc9a18e61fd97feeb87f27d9cb" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Texas Wine Collective         </h4>         <b>📍 10354 US-290, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Sun-Thur 11-5, Fri & Sat 10-5:30<br>         <br><span style='font-size: 12px;'>Texas Wine Collective, the first wine collective in the Texas Hill Country, sets the standard for authentic hospitality, presents wines from multiple Texas winemakers, including Brennan Vineyards, Lost Oak Winery, and McPherson Cellars, and is home t...</span>         <br><a href='https://www.texaswinecollective.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_9301dd8262ec18e55dccacc596dafcc4.setContent(html_d5384ecc9a18e61fd97feeb87f27d9cb);
+            
+        
+
+        circle_marker_5d5d281e328e5fd660e8a04abb214113.bindPopup(popup_9301dd8262ec18e55dccacc596dafcc4)
+        ;
+
+        
+    
+    
+            circle_marker_5d5d281e328e5fd660e8a04abb214113.bindTooltip(
+                `<div>
+                     🍷 Texas Wine Collective — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ed33a938896abf985dc14229be708b6a = L.circleMarker(
+                [30.759506, -98.346952],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_32956a39f51931679e1d7577826dfc5d = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_a55b83588b4d00993b13d259450cd754 = $(`<div id="html_a55b83588b4d00993b13d259450cd754" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Torr Na Lochs Vineyard         </h4>         <b>📍 7055 TX-29, Burnet, Texas 78611</b><br>         <b>⏰ Hours:</b> HOURS: Tue-Thur & Sun 12-5, Fri & Sat 12-6<br>         <br><span style='font-size: 12px;'>Torr Na Lochs loosely translates from Gaelic to Hill Over Lakes. The Winery sits high above the Colorado River valley overlooking Inks & Buchanan Lakes. The leisurely drive along a granite gravel road ends at the winery building, where you can choose...</span>         <br><a href='http://www.torrnalochs.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_32956a39f51931679e1d7577826dfc5d.setContent(html_a55b83588b4d00993b13d259450cd754);
+            
+        
+
+        circle_marker_ed33a938896abf985dc14229be708b6a.bindPopup(popup_32956a39f51931679e1d7577826dfc5d)
+        ;
+
+        
+    
+    
+            circle_marker_ed33a938896abf985dc14229be708b6a.bindTooltip(
+                `<div>
+                     🍷 Torr Na Lochs Vineyard — Burnet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5db0f97c28f71d90a611a8f307a646a3 = L.circleMarker(
+                [30.045816, -99.139956],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_b146aec4146cbef851a7c193c796ecb9 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_59656943e9550a6698e83a67fb9e0119 = $(`<div id="html_59656943e9550a6698e83a67fb9e0119" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Turtle Creek Olives and Vines         </h4>         <b>📍 211 Earl Garrett St, Kerrville, Texas 78028</b><br>         <b>⏰ Hours:</b> HOURS: Tue-Sat 12-8, Reservations Recommended<br>         <br><span style='font-size: 12px;'>Our Tasting room located inside a Landmark 1890 Masonic Building in historic downtown Kerrville offers a distinctive tasting experience. Our guests enjoy our 100% Texas and Estate Private Label Wines as well as curated wines from respected regions ar...</span>         <br><a href='https://www.turtlecreekolivesandvines.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_b146aec4146cbef851a7c193c796ecb9.setContent(html_59656943e9550a6698e83a67fb9e0119);
+            
+        
+
+        circle_marker_5db0f97c28f71d90a611a8f307a646a3.bindPopup(popup_b146aec4146cbef851a7c193c796ecb9)
+        ;
+
+        
+    
+    
+            circle_marker_5db0f97c28f71d90a611a8f307a646a3.bindTooltip(
+                `<div>
+                     🍷 Turtle Creek Olives and Vines — Kerrville
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a332f1e3650003066c50a74d4ba5e97b = L.circleMarker(
+                [29.951008, -99.186229],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_4f28d5775f9ea663850f5beca52bda19 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_c1530088d282a8809cac33068ccf16c9 = $(`<div id="html_c1530088d282a8809cac33068ccf16c9" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Turtle Creek Vineyard         </h4>         <b>📍 183 Fall Creek Rd, Kerrville, Texas 78028</b><br>         <b>⏰ Hours:</b> HOURS: Friday-Monday 12-6<br>         <br><span style='font-size: 12px;'>Turtle Creek Vineyard is the perfect place to relax with a glass of our 100% Texas wines overlooking amazing vistas of Turtle Creek. We are located just 8 miles south of downtown Kerrville off Highway 16. We are family owned and operated that takes p...</span>         <br><a href='https://www.turtlecreekvineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_4f28d5775f9ea663850f5beca52bda19.setContent(html_c1530088d282a8809cac33068ccf16c9);
+            
+        
+
+        circle_marker_a332f1e3650003066c50a74d4ba5e97b.bindPopup(popup_4f28d5775f9ea663850f5beca52bda19)
+        ;
+
+        
+    
+    
+            circle_marker_a332f1e3650003066c50a74d4ba5e97b.bindTooltip(
+                `<div>
+                     🍷 Turtle Creek Vineyard — Kerrville
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_84a830dac2275b6f7a760e867c194570 = L.circleMarker(
+                [30.704, -98.40207],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_19cfee7852fbbc3be276ba356056f78a = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0d2dd4bb48ee34e79c5af174324ed1fe = $(`<div id="html_0d2dd4bb48ee34e79c5af174324ed1fe" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Uplift Vineyard         </h4>         <b>📍 1411 Co Rd 119, Burnet, Texas 78611</b><br>         <b>⏰ Hours:</b> HOURS: Thur-Sun Reservation Only<br>         <br><span style='font-size: 12px;'>Founded by the team behind William Chris, Uplift Vineyard sits in the Llano Uplift geological region, one of the most unique and desirable spots to grow wine in the Texas Hill Country. Winemaker Claire Richardson seeks to explore and celebrate all th...</span>         <br><a href='https://upliftvineyard.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_19cfee7852fbbc3be276ba356056f78a.setContent(html_0d2dd4bb48ee34e79c5af174324ed1fe);
+            
+        
+
+        circle_marker_84a830dac2275b6f7a760e867c194570.bindPopup(popup_19cfee7852fbbc3be276ba356056f78a)
+        ;
+
+        
+    
+    
+            circle_marker_84a830dac2275b6f7a760e867c194570.bindTooltip(
+                `<div>
+                     🍷 Uplift Vineyard — Burnet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_70bed825556847b89d458d1b22e0672d = L.circleMarker(
+                [30.756839, -98.226025],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_ec4f6fe63773f75e7459fc991eaef84c = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_e35c9e8689df23376ac90a5b2ef9798b = $(`<div id="html_e35c9e8689df23376ac90a5b2ef9798b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Wedding Oak Winery Burnet         </h4>         <b>📍 229 S Pierce St, Burnet, Texas 78611</b><br>         <b>⏰ Hours:</b> HOURS: See website for operating hours<br>         <br><span style='font-size: 12px;'>Our historic hospitality center and tasting room highlights the restoration of the historic two-story 1883 Badger Building including a rooftop terrace, large patio, event area, and elevator for easy access. We are deeply committed to 100% Texas Vitic...</span>         <br><a href='http://www.weddingoakwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_ec4f6fe63773f75e7459fc991eaef84c.setContent(html_e35c9e8689df23376ac90a5b2ef9798b);
+            
+        
+
+        circle_marker_70bed825556847b89d458d1b22e0672d.bindPopup(popup_ec4f6fe63773f75e7459fc991eaef84c)
+        ;
+
+        
+    
+    
+            circle_marker_70bed825556847b89d458d1b22e0672d.bindTooltip(
+                `<div>
+                     🍷 Wedding Oak Winery Burnet — Burnet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_da1635e81f717a3d262439a75f21bdcb = L.circleMarker(
+                [30.224112, -98.798122],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_6a9675e0de0ee40bb2096e3b24f15316 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_880a0a46584ae9d9a8ecb1020c05842d = $(`<div id="html_880a0a46584ae9d9a8ecb1020c05842d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Wedding Oak Winery Fredericksburg         </h4>         <b>📍 6009 Suite B US, Hwy 290 E, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: See website for operating hours<br>         <br><span style='font-size: 12px;'>Come enjoy our wines of purpose, grown from 100% Texas wine grapes, as you relax with your family and friends along the hustle and bustle of Wine Road 290. Located directly across from Alstadt Brewery. Our Texas Roots Run Deep!...</span>         <br><a href='http://www.weddingoakwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_6a9675e0de0ee40bb2096e3b24f15316.setContent(html_880a0a46584ae9d9a8ecb1020c05842d);
+            
+        
+
+        circle_marker_da1635e81f717a3d262439a75f21bdcb.bindPopup(popup_6a9675e0de0ee40bb2096e3b24f15316)
+        ;
+
+        
+    
+    
+            circle_marker_da1635e81f717a3d262439a75f21bdcb.bindTooltip(
+                `<div>
+                     🍷 Wedding Oak Winery Fredericksburg — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_508fe1596b65654aae7a5860c3ddcd42 = L.circleMarker(
+                [30.756839, -98.226025],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_de7f3d9516c0983ed7b65a699c7aa584 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_0cc5e1fa6ad0cbfcd8259ac772ed4dd9 = $(`<div id="html_0cc5e1fa6ad0cbfcd8259ac772ed4dd9" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Wedding Oak Winery San Saba         </h4>         <b>📍 229 S Pierce St, Burnet, Texas 78611</b><br>         <b>⏰ Hours:</b> HOURS: See website for operating hours<br>         <br><span style='font-size: 12px;'>Located in downtown San Saba at the intersection of US 190 & State Hwy 16, our beautiful tasting room showcases a restored 1926 building and courtyard. We are deeply committed to Texas viticulture and our wines feature warm weather varietals such as ...</span>         <br><a href='http://www.weddingoakwinery.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_de7f3d9516c0983ed7b65a699c7aa584.setContent(html_0cc5e1fa6ad0cbfcd8259ac772ed4dd9);
+            
+        
+
+        circle_marker_508fe1596b65654aae7a5860c3ddcd42.bindPopup(popup_de7f3d9516c0983ed7b65a699c7aa584)
+        ;
+
+        
+    
+    
+            circle_marker_508fe1596b65654aae7a5860c3ddcd42.bindTooltip(
+                `<div>
+                     🍷 Wedding Oak Winery San Saba — Burnet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a8925362ba773808657a27f4b3d69729 = L.circleMarker(
+                [30.222518, -98.76848],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_c1fd6d02236bac2da37237af4fc6e023 = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_69e813abd5177ef32a181b62313503a2 = $(`<div id="html_69e813abd5177ef32a181b62313503a2" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             Wildseed Farms & Winery         </h4>         <b>📍 100 Legacy Dr, Fredericksburg, Texas 78624</b><br>         <b>⏰ Hours:</b> HOURS: Mon-Sat 11-5pm, Sun 12-5pm<br>         <br><span style='font-size: 12px;'>Extraordinary wines begin with exceptional grapes. In 2015, the Thomas family put five generations of farming experience into the planting of their first vineyard. Currently the vineyard has expanded to 55 acres. Wildseed Vineyards is proud to serve ...</span>         <br><a href='http://wildseedfarms.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_c1fd6d02236bac2da37237af4fc6e023.setContent(html_69e813abd5177ef32a181b62313503a2);
+            
+        
+
+        circle_marker_a8925362ba773808657a27f4b3d69729.bindPopup(popup_c1fd6d02236bac2da37237af4fc6e023)
+        ;
+
+        
+    
+    
+            circle_marker_a8925362ba773808657a27f4b3d69729.bindTooltip(
+                `<div>
+                     🍷 Wildseed Farms & Winery — Fredericksburg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_0bc771eeb02418f554b66890c3398daa = L.circleMarker(
+                [30.24396, -98.571516],
+                {"bubblingMouseEvents": true, "color": "#BF5700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#D87035", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+        
+    
+        var popup_b9f255f135e766b9cef049d7cf654cdd = L.popup({"maxWidth": 340});
+
+        
+            
+                var html_dccace902379a0302e0519f4128fde7b = $(`<div id="html_dccace902379a0302e0519f4128fde7b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; font-size: 13px;                 min-width: 220px; max-width: 320px;">         <h4 style="margin: 0 0 6px 0; color: #BF5700;                    border-bottom: 1px solid #ccc; padding-bottom: 4px;">             William Chris Vineyards         </h4>         <b>📍 10352 US-290, Hye, Texas 78635</b><br>         <b>⏰ Hours:</b> HOURS: Sun-Wed 11-5, Thur-Sat 10-6 (Reservations encouraged)<br>         <br><span style='font-size: 12px;'>At William Chris Vineyards, we focus on responsibly grown, 100% Texas wine. In addition to farming our vineyards, we work with family-owned farms across the state to source the highest quality fruit. We believe the best wines are ones that express th...</span>         <br><a href='https://www.williamchriswines.com/' target='_blank' style='color: #BF5700;'>Visit Website ↗</a>     </div>     </div>`)[0];
+                popup_b9f255f135e766b9cef049d7cf654cdd.setContent(html_dccace902379a0302e0519f4128fde7b);
+            
+        
+
+        circle_marker_0bc771eeb02418f554b66890c3398daa.bindPopup(popup_b9f255f135e766b9cef049d7cf654cdd)
+        ;
+
+        
+    
+    
+            circle_marker_0bc771eeb02418f554b66890c3398daa.bindTooltip(
+                `<div>
+                     🍷 William Chris Vineyards — Hye
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_613bc69972a3e8a4dfb6ea419afece09_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_60b188e495249417b6eddeb33d1e7c09,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_613bc69972a3e8a4dfb6ea419afece09 = L.control.layers(
+                layer_control_613bc69972a3e8a4dfb6ea419afece09_layers.base_layers,
+                layer_control_613bc69972a3e8a4dfb6ea419afece09_layers.overlays,
+                {"autoZIndex": true, "collapsed": true, "position": "topright"}
+            ).addTo(map_5aeb351c19e5c80c5ecb17b8af5d7b46);
+
+        
+</script>
+</html>
