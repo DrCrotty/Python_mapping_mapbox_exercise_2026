@@ -37,7 +37,7 @@ import time
 # =============================================================================
 # Token starts with "pk." — find it at: https://account.mapbox.com/access-tokens/
 
-MAPBOX_TOKEN = "pk.eyJ1IjoiaGFyY2Vtb250IiwiYSI6ImNtMXpsdG1zYjA4bGsya3B4eHN3ODNsangifQ.b-O9MIHMPExCoxlkwd8-6w"
+import os
 
 if MAPBOX_TOKEN == "PASTE_YOUR_MAPBOX_TOKEN_HERE":
     print("ERROR: Please add your Mapbox access token to MAPBOX_TOKEN.")
